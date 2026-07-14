@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ifg-hztp.vercel.app/sitemap.xml
